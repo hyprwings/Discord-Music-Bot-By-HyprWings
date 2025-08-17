@@ -1,0 +1,40 @@
+{
+  "name": "hyprwings-music-bot",
+  "version": "1.2.0",
+  "description": "A powerful Discord music bot with AI-powered song suggestions, high-quality audio streaming, and advanced music controls",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js",
+    "install-deps": "npm install",
+    "update": "npm update"
+  },
+  "keywords": [
+    "discord",
+    "music",
+    "bot",
+    "lavalink",
+    "ai",
+    "gemini",
+    "discord.js",
+    "shoukaku",
+    "hyprwings"
+  ],
+  "author": "HyprWings Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.17.0",
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.7.2",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "shoukaku": "^4.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
